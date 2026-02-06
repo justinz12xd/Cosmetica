@@ -8,8 +8,8 @@ const _inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const _playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-playfair' })
 
 export const metadata: Metadata = {
-  title: 'Bella Spa - Citas',
-  description: 'Panel de citas registradas para Bella Spa',
+  title: 'La Galia Academy Ec',
+  description: 'Cursos de Profesionales Estéticos en Manta',
 }
 
 export default function RootLayout({

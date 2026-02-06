@@ -10,9 +10,9 @@ export function SpaHeader() {
           </div>
           <div>
             <h1 className="font-serif text-xl font-bold tracking-tight text-foreground">
-              Bella Spa
+              La Galia Academy Ec
             </h1>
-            <p className="text-xs text-muted-foreground">Centro de belleza y bienestar</p>
+            <p className="text-xs text-muted-foreground">Cursos de Profesionales Estéticos en Manta</p>
           </div>
         </div>
         <div className="flex items-center gap-2 rounded-lg bg-secondary px-4 py-2">
